@@ -1,0 +1,14 @@
+# Secrets — never commit (use .env.local.example as template)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+node_modules/
+.next/
+out/
+tsconfig.tsbuildinfo
+*.log
+.DS_Store
+
+.vercel
